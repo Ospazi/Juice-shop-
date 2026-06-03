@@ -4,6 +4,7 @@
 #### Infrastructure  
 * Uses JWT, which encodes user information within
 * The Users table has 13 columns
+* SEED PHRASE --> purpose betray marriage blame crunch monitor spin slide donate sport lift clutch
 
 
 #### **USERS**  
